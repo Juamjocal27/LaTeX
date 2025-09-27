@@ -1,0 +1,40 @@
+\documentclass{article}
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+
+\title{Diseño de una tabla}
+\author{Juan Jose Caparicona Marca}
+\date{19 Septiembre de 2025}
+
+\begin{document}
+    \maketitle
+    \begin{table}[h]
+    \centering
+    \begin{tabular}{l l r >{\columncolor{red!20}}r >{\columncolor{red!20}}l}
+        \toprule
+        Nro. & \multicolumn{2}{c}{Nombre y Apellido} & \cellcolor{red!20}Edad & \cellcolor{red!20}Género \\
+        \midrule
+        1 & Juan & Pérez & \cellcolor{red!20}25 & \cellcolor{red!20}Masculino \\
+        2 & María & Rodríguez & \cellcolor{red!20}30 & \cellcolor{red!20}Femenino \\
+        3 & Carlos & López & \cellcolor{red!20}28 & \cellcolor{red!20}Masculino \\
+        4 & Ana & García & \cellcolor{red!20}22 & \cellcolor{red!20}Femenino \\
+        5 & Luis & Hernández & \cellcolor{red!20}35 & \cellcolor{red!20}Masculino \\
+        \bottomrule
+    \end{tabular}
+    \end{table}
+
+    \newpage
+    \begin{tabular}{llc>{\columncolor{red!20}}c>{\columncolor{red!20}}r}
+        \toprule
+        Nro. & \multicolumn{2}{c}{Nombre y apellido} & Edad & Genero \\
+        \midrule
+        1 & Juan & Pérez & 25 & Masculino \\
+        2 & Maria & Rodriguez & 30 & Femenino \\
+        3 & Carlos & López & 28 & Masculino \\
+        4 & Ana & García & 22 & Femenino \\
+        5 & Luis & Hernández & 35 & Masculino \\
+        \bottomrule
+        
+    \end{tabular}
+
+\end{document}
